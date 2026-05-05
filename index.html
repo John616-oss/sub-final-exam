@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">MY PORTFOLIO</a>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skill.html">Skills</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+               
+               
+                <li><a href="anime.html">Anime</a></li>
+                <li><a href="game.html">Gaming</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Welcome to My World</h1>
+        <p>Passionate | Creative | Driven | Ambitious</p>
+        <a href="#intro" class="cta-button">Learn More About Me</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <!-- INTRODUCTION SECTION -->
+        <section id="intro">
+            <h2>Hi, I'm [Your Name]</h2>
+            <p>Welcome to my personal portfolio! I am a multi-talented individual with diverse interests and ambitions. Whether it's software development, creative pursuits, or exploring new opportunities, I'm always ready to take on new challenges and grow as a person.</p>
+            <p>This portfolio showcases my skills, achievements, hobbies, and journey. Feel free to explore and get to know me better through the different sections of this website.</p>
+        </section>
+
+        <!-- HIGHLIGHTS SECTION -->
+        <section>
+            <h2>What I Do</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3> Software Development</h3>
+                    <p>Creating innovative solutions with HTML, CSS, JavaScript, and other programming languages.</p>
+                </div>
+                <div class="card">
+                    <h3> Gaming & Content</h3>
+                    <p>Passionate gamer and content creator exploring the world of online gaming and streaming.</p>
+                </div>
+                <div class="card">
+                    <h3> Learning & Growth</h3>
+                    <p>Continuously improving my skills and knowledge across various fields and disciplines.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK LINKS SECTION -->
+        <section>
+            <h2>Quick Navigation</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3> About Me</h3>
+                    <p>Learn about my background, education, and career goals.</p>
+                    <a href="about.html" class="cta-button" style="display: inline-block; margin-top: 0.5rem;">View</a>
+                </div>
+                <div class="card">
+                    <h3> My Skills</h3>
+                    <p>Discover my technical and professional skills.</p>
+                    <a href="skill.html" class="cta-button" style="display: inline-block; margin-top: 0.5rem;">View</a>
+                </div>
+                <div class="card">
+                    <h3> Gallery</h3>
+                    <p>Check out my personal photos and achievements.</p>
+                    <a href="gallery.html" class="cta-button" style="display: inline-block; margin-top: 0.5rem;">View</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.querySelector('.nav-menu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-menu').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>

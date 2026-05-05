@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">MY PORTFOLIO</a>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skill.html">Skills</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                
+                
+               
+                <li><a href="anime.html">Anime</a></li>
+                <li><a href="game.html">Gaming</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>About Me</h1>
+        <p>Get to know who I am, my background, and where I'm headed</p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <!-- BIOGRAPHY SECTION -->
+        <section>
+            <h2>Who Am I?</h2>
+            <p>Hello! I'm Verzosa, John Carlo S.  a passionate and driven individual with a diverse range of interests and skills. I believe in continuous learning and personal growth, always seeking new opportunities to challenge myself and expand my horizons.</p>
+            <p>From a young age, I've been fascinated by technology, creativity, and making an impact in the world. My journey has been shaped by my curiosity, determination, and the amazing people I've met along the way. I'm not just focused on one path—I'm exploring multiple careers and possibilities to find where I can make the greatest difference.</p>
+        </section>
+
+        <!-- EDUCATIONAL BACKGROUND SECTION -->
+       
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.querySelector('.nav-menu');
+            navMenu.classList.toggle('active');
+        }
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-menu').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
